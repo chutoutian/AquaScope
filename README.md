@@ -2,7 +2,7 @@
 
 # AquaScope: Reliable Underwater Image Transmission on Mobile Devices
 
-[📄 Paper (arXiv)](https://arxiv.org/abs/2502.10891) | [🌐 Project Website](https://chutoutian.github.io/aquascope.github.io/) | [📁 Data & Checkpoints (Google Drive)](https://drive.google.com/file/d/1zg30JxvskZU5_nYn1bSiV0O40uyTQa9b/view?usp=sharing)
+[📄 Paper (ACM)](https://dl.acm.org/doi/10.1145/3745756.3809226) | [🌐 Project Website](https://chutoutian.github.io/aquascope.github.io/) | [📁 Data & Checkpoints (Google Drive)](https://drive.google.com/file/d/1zg30JxvskZU5_nYn1bSiV0O40uyTQa9b/view?usp=sharing)
 
 </div>
 
@@ -105,15 +105,19 @@ This project is released under the [MIT License](LICENSE).
 If you use our work, please cite:
 
 ```bibtex
-@misc{tian2025aquascopereliableunderwaterimage,
-  title         = {AquaScope: Reliable Underwater Image Transmission on Mobile Devices},
+@inproceedings{tian2026aquascope,
+  title         = {{AquaScope}: Reliable Underwater Image Transmission on Mobile Devices},
   author        = {Beitong Tian and Lingzhi Zhao and Bo Chen and Mingyuan Wu and Haozhen Zheng and Deepak Vasisht and Francis Y. Yan and Klara Nahrstedt},
-  year          = {2025},
-  eprint        = {2502.10891},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.NI},
-  url           = {https://arxiv.org/abs/2502.10891},
+  booktitle     = {Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services},
+  series        = {MobiSys '26},
+  year          = {2026},
+  pages         = {607--621},
+  publisher     = {Association for Computing Machinery},
+  address       = {New York, NY, USA},
+  doi           = {10.1145/3745756.3809226},
+  url           = {https://dl.acm.org/doi/10.1145/3745756.3809226},
 }
+```
 
 
 
