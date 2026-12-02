@@ -2,7 +2,7 @@
 
 # AquaScope: Reliable Underwater Image Transmission on Mobile Devices
 
-[📄 Paper (ACM)](https://dl.acm.org/doi/10.1145/3745756.3809226) | [🌐 Project Website](https://chutoutian.github.io/aquascope.github.io/) | [📁 Data & Checkpoints (Google Drive)](https://drive.google.com/file/d/1zg30JxvskZU5_nYn1bSiV0O40uyTQa9b/view?usp=sharing)
+[📄 Paper](https://dl.acm.org/doi/10.1145/3745756.3809226) | [🌐 Project Website](https://chutoutian.github.io/aquascope.github.io/) | [📁 Data & Checkpoints (Google Drive)](https://drive.google.com/file/d/1zg30JxvskZU5_nYn1bSiV0O40uyTQa9b/view?usp=sharing)
 
 </div>
 
